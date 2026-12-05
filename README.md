@@ -24,5 +24,5 @@ Je recherche un **stage PFE** en sécurité offensive, SOC ou DevSecOps.
 
 ## Me contacter
 - 📧 chaimaromdhani710@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/chaimaromdhani)
+- 💼 [LinkedIn](https://www.linkedin.com/in/chaima-romdhani-1947a4450/)
 - 🌐 [Portfolio](https://chaimaromdhani.github.io)
